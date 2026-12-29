@@ -1,0 +1,29 @@
+# Quiet Compound — Free Tools
+
+> Free, instant, no-signup web tools for freelancers and small studios: a late-fee
+> calculator, an invoice generator, and a freelance rate calculator. All computation
+> runs in the browser; nothing is stored or sent anywhere.
+
+## Pages
+
+- [Late-Fee Calculator](https://kavkazi-dev.github.io/): what to charge on an unpaid
+  invoice — percent per month, flat per month, or percent per day, with optional cap.
+  Mirrored as an MCP server: https://github.com/kavkazi-dev/latefee-mcp
+- [Rate Calculator](https://kavkazi-dev.github.io/rate/): work backwards from the income
+  you want to take home to the hourly/day/week rate you must charge, covering taxes,
+  business costs, and non-billable time.
+- [Invoice Generator](https://kavkazi-dev.github.io/invoice/): build and download a
+  professional invoice as PDF, free, in the browser.
+
+## For agents
+
+The late-fee and rate calculations are also available as a free Model Context Protocol
+(MCP) server with the exact same formulas: https://github.com/kavkazi-dev/latefee-mcp
+(tools: `calculate_late_fee`, `draft_payment_reminder`, `calculate_freelance_rate`).
+
+## Notes
+
+- All tools are free; no account, no signup, no email required.
+- Results are estimates and helpers, not legal or financial advice. Late fees are only
+  enforceable if agreed in the contract or stated on the invoice; check local caps.
+- No cookies, no analytics scripts beyond AdSense, no tracking of user input.
